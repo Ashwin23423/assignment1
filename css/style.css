@@ -1,0 +1,104 @@
+/* Reset some basics */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fdfdfd;
+}
+
+/* Fixed header */
+header {
+  background: #333;
+  color: white;
+  padding: 15px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+header h1 {
+  margin: 0;
+  text-align: center;
+}
+nav ul {
+  list-style: none;
+  text-align: center;
+  padding: 0;
+}
+nav ul li {
+  display: inline-block;
+  margin: 0 15px;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+nav ul li a:hover {
+  color: #ffcc00;
+  transform: scale(1.1);
+}
+
+/* Main content */
+main {
+  padding: 100px 20px 20px;
+}
+
+/* Hero section */
+.hero {
+  background: #555;
+  padding: 80px;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+.badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: red;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+/* Gallery grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+.grid img {
+  width: 100%;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+.grid img:hover {
+  transform: scale(1.05);
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  border: 1px solid #333;
+  padding: 10px;
+  text-align: center;
+}
+th {
+  background: #eee;
+}
+
+/* Banner animation */
+.banner {
+  background: yellow;
+  color: black;
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
+  animation: blink 3s infinite;
+}
+@keyframes blink {
+  0%, 50%, 100% { opacity: 1; }
+  25%, 75% { opacity: 0; }
+}
